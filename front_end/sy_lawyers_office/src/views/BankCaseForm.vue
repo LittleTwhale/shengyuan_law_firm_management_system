@@ -739,6 +739,7 @@
               placeholder="请选择案件状态"
               filterable
               clearable
+              :value-on-clear="null"
               style="width: 100%"
             >
               <el-option
@@ -766,6 +767,7 @@
               placeholder="请选择"
               filterable
               clearable
+              :value-on-clear="null"
               style="width: 100%"
             >
               <el-option
@@ -815,6 +817,7 @@
               placeholder="请选择"
               style="width: 100%"
               :disabled="isRestricted"
+              :value-on-clear="null"
             >
               <el-option
                 v-for="item in lawyerOptions"
@@ -833,6 +836,7 @@
               placeholder="请选择"
               style="width: 100%"
               clearable
+              :value-on-clear="null"
             >
               <el-option
                 v-for="item in lawyerOptions"
@@ -851,6 +855,7 @@
               placeholder="请选择"
               style="width: 100%"
               clearable
+              :value-on-clear="null"
             >
               <el-option
                 v-for="item in lawyerOptions"
@@ -1327,6 +1332,7 @@
               v-model="formData.bank_case_details.judgment_method"
               style="width: 100%"
               clearable
+              :value-on-clear="null"
               placeholder="请选择裁判方式"
             >
               <el-option label="判决" value="判决" />
@@ -1483,6 +1489,7 @@
               placeholder="请选择"
               style="width: 100%"
               clearable
+              :value-on-clear="null"
             >
               <el-option
                 v-for="item in lawyerOptions"
@@ -1501,6 +1508,7 @@
               placeholder="请选择"
               style="width: 100%"
               clearable
+              :value-on-clear="null"
             >
               <el-option
                 v-for="item in lawyerOptions"

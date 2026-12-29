@@ -692,6 +692,20 @@ const handleSubmit = async () => {
       try {
         const submitData = JSON.parse(JSON.stringify(formData))
 
+        // ================== 律师ID空值归一化 ==================
+        // el-select 点击清除按钮产生的是 undefined，JSON.stringify 会直接丢弃该键，
+        // 后端 update_case 使用 exclude_unset=True 会跳过未出现的字段，
+        // 导致"清空律师后保存看似成功、实际删不掉"。此处统一补成 null 显式清空。
+        ;[
+          'main_lawyer_id',
+          'assistant_lawyer_id',
+          'assistant_lawyer_2_id',
+          'execution_lawyer_id',
+          'execution_assistant_id',
+        ].forEach((key) => {
+          if (submitData[key] === undefined) submitData[key] = null
+        })
+
         // 清理非本业务类型的数据
         if (submitData.case_category !== '银行案件') {
           submitData.bank_case_details = null

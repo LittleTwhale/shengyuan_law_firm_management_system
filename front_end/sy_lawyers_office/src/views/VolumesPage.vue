@@ -279,6 +279,7 @@
                 placeholder="选择类别"
                 style="width: 100%"
                 clearable
+                :value-on-clear="null"
               >
                 <el-option v-for="c in caseCategories" :key="c" :label="c" :value="c" />
               </el-select>
@@ -295,6 +296,7 @@
               placeholder="选择类别"
               style="width: 100%"
               clearable
+              :value-on-clear="null"
             >
               <el-option v-for="c in caseCategories" :key="c" :label="c" :value="c" />
             </el-select>

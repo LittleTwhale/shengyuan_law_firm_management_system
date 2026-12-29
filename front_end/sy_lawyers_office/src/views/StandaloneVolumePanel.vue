@@ -481,7 +481,7 @@
           </el-col>
           <el-col :span="12">
             <el-form-item label="案件类别">
-              <el-select v-model="infoForm.category" style="width: 100%" clearable>
+              <el-select v-model="infoForm.category" style="width: 100%" clearable :value-on-clear="null">
                 <el-option v-for="c in caseCategories" :key="c" :label="c" :value="c" />
               </el-select>
             </el-form-item>
@@ -492,7 +492,7 @@
             ><el-input v-model="infoForm.main_lawyer_name"
           /></el-form-item>
           <el-form-item label="案件类别">
-            <el-select v-model="infoForm.category" style="width: 100%" clearable>
+            <el-select v-model="infoForm.category" style="width: 100%" clearable :value-on-clear="null">
               <el-option v-for="c in caseCategories" :key="c" :label="c" :value="c" />
             </el-select>
           </el-form-item>

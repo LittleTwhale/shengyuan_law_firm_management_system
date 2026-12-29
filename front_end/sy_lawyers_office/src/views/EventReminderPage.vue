@@ -293,6 +293,7 @@
             placeholder="请选择或搜索关联的业务"
             filterable
             clearable
+            :value-on-clear="null"
             style="width: 100%"
           >
             <el-option

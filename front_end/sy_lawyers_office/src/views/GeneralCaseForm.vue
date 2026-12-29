@@ -570,6 +570,7 @@
             placeholder="请选择"
             style="width: 100%"
             :disabled="isRestricted"
+            :value-on-clear="null"
           >
             <el-option
               v-for="item in lawyerOptions"
@@ -588,6 +589,7 @@
             placeholder="请选择"
             style="width: 100%"
             clearable
+            :value-on-clear="null"
           >
             <el-option
               v-for="item in lawyerOptions"
@@ -606,6 +608,7 @@
             placeholder="请选择"
             style="width: 100%"
             clearable
+            :value-on-clear="null"
           >
             <el-option
               v-for="item in lawyerOptions"
@@ -624,6 +627,7 @@
             placeholder="请选择"
             style="width: 100%"
             clearable
+            :value-on-clear="null"
           >
             <el-option
               v-for="item in lawyerOptions"
@@ -642,6 +646,7 @@
             placeholder="请选择"
             style="width: 100%"
             clearable
+            :value-on-clear="null"
           >
             <el-option
               v-for="item in lawyerOptions"
